@@ -1,0 +1,6 @@
+{
+  "name": "Senate Results Verification and Dispatch",
+  "description": "Secure university workspace for verifying CSC and SWE student academic results by the Senate and dispatching personalized advisory emails to parents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
